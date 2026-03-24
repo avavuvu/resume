@@ -51,7 +51,7 @@ const jobsWithoutReferences: (
             "Design consultation in an independent role in a small team.", 
             "Additional contributions to the crossword", 
         ],
-        refKey: "william",
+        refKey: "w",
     },
         {
         title: "Freelance Web Developer",
@@ -63,7 +63,7 @@ const jobsWithoutReferences: (
     },
     {
         title: "Retail – Woodfrog Bakery",
-        refKey: "jody",
+        refKey: "j",
         date: "2024-2025",
         paragraph:[ 
             "Delivered customer service in a high-volume retail environment",
